@@ -268,17 +268,19 @@ export default function GSAPShowcase() {
             <div
               ref={clipRef}
               className="relative h-16 sm:h-24 flex items-center overflow-hidden"
-              style={{ background: 'linear-gradient(135deg, #c48c4a15 0%, #f0c47215 100%)' }}
+              style={{ background: 'linear-gradient(135deg, #c48c4a 0%, #e0ae6e 50%, #f0c472 100%)' }}
             >
               <div ref={marqueeRef} className="flex whitespace-nowrap" style={{ width: 'max-content' }}>
                 {Array(4).fill('Scroll • Animate • Inspire • Create • Design • Build • ').map((text, i) => (
-                  <div key={i} className="font-display text-2xl sm:text-3xl md:text-4xl font-black text-white px-4">
+                  <div key={i} className="font-display text-2xl sm:text-3xl md:text-4xl font-black px-4"
+                    style={{ color: '#0a0a1e' }}>
                     {text}
                   </div>
                 ))}
               </div>
             </div>
           </div>
+
 
           {/* Floating Icons */}
           <div

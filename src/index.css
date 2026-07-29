@@ -98,6 +98,16 @@ main {
   border-color: var(--accent);
 }
 
+/* ── Golden Star Particles ── */
+.cursor-star {
+  position: fixed;
+  pointer-events: none;
+  z-index: 99997;
+  transform: translate(-50%, -50%);
+  line-height: 0;
+  will-change: transform, opacity;
+}
+
 /* ── Page Loader ── */
 .loader {
   position: fixed;
